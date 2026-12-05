@@ -28,5 +28,9 @@
     "eslint-config-next": "16.4.6",
     "postcss": "^8.5.8",
     "tailwindcss": "^4.2.2"
+  },
+  "overrides": {
+    "flatted": "^3.6.1",
+    "cross-spawn": "^7.1.2"
   }
 }
