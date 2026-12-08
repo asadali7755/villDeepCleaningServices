@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { validateContactForm } from "@/lib/validators";
 import { services } from "@/data/services";
 import { Resend } from "resend";
+import { spamReasons, looksLikeSpam } from "@/lib/spamCheck";
 
 const rateLimit = new Map<string, { count: number; resetAt: number }>();
 
@@ -78,6 +79,10 @@ export async function POST(request: Request) {
     const apiKey = process.env.RESEND_API_KEY;
     const source = typeof body.source === "string" ? body.source : "Contact page";
 
+    // Flag, never drop: a flagged lead is still emailed with [SPAM?] in front.
+    const reasons = spamReasons(String(phone), `${name} ${email} ${message}`);
+    const spam = looksLikeSpam(reasons);
+
     // No key means no email is going anywhere. Answering "thank you" to that
     // loses the enquiry silently — the visitor believes they are in the queue
     // and nobody is ever told. Fail instead, so the form can point them at
@@ -108,7 +113,7 @@ export async function POST(request: Request) {
       from: fromAddress,
       to: contactEmail,
       replyTo: email,
-      subject: `New Lead — ${serviceLabel} | VillaDeepCleaning.com`,
+      subject: `${spam ? "[SPAM?] " : ""}New Lead — ${serviceLabel} | VillaDeepCleaning.com`,
       html: `
         <div style="font-family:sans-serif;max-width:560px;margin:0 auto;padding:32px;background:#f9f6f1;border-radius:12px;">
           <div style="text-align:center;margin-bottom:24px;">
@@ -116,6 +121,7 @@ export async function POST(request: Request) {
             <p style="margin:0;font-size:14px;color:#c9a84c;font-weight:600;">from villadeepcleaning.com</p>
           </div>
           <table style="width:100%;border-collapse:collapse;">
+            ${spam ? row("Spam check", escapeHtml("Looks like spam: " + reasons.join(", ")), true) : ""}
             ${row("Source", "villadeepcleaning.com", true)}
             ${row("Page", escapeHtml(source))}
             ${row("Name", escapeHtml(name))}
