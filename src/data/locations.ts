@@ -7,8 +7,8 @@ export const emirates: Emirate[] = [
     description: "Al Haya provides premium cleaning services across Dubai, from luxury villas in Jumeirah to high-rise apartments in Dubai Marina. Our trained professionals serve every neighborhood with the same dedication to excellence that has made us Dubai's trusted cleaning partner.",
     image: "/images/locations/dubai.webp",
     heroImage: "/images/heroes/dubai-hero.webp",
-    metaTitle: "Villa & Apartment Cleaning Dubai | Deep Cleaning UAE",
-    metaDescription: "Best villa cleaning, apartment cleaning & deep cleaning in Dubai. Trusted by 5000+ families. Free quote: +971 56 312 9254.",
+    metaTitle: "Villa Cleaning Dubai | Deep Cleaning at Home",
+    metaDescription: "Villa, apartment and move-in/move-out deep cleaning in Dubai, done at your home. Send a photo on WhatsApp for a free quote: +971 56 312 9254.",
     intro: "Dubai is where Al Haya works most — our teams are on the road here every day, covering everything from beachfront Jumeirah villas to high-rise Marina apartments and fast-turnaround Business Bay offices. With eight core zones covered directly, Dubai residents get the fastest response times and the deepest local knowledge of any emirate we serve.",
     sections: [
       {
@@ -272,8 +272,8 @@ export const emirates: Emirate[] = [
     description: "As the capital of the UAE, Abu Dhabi demands cleaning services that match its world-class standards. Al Haya serves residential and commercial properties across Abu Dhabi with the professionalism and attention to detail the capital deserves.",
     image: "/images/locations/abu-dhabi.webp",
     heroImage: "/images/heroes/abu-dhabi-hero.webp",
-    metaTitle: "Cleaning Services in Abu Dhabi",
-    metaDescription: "Professional cleaning services in Abu Dhabi. Villa, apartment, and office cleaning across the UAE capital.",
+    metaTitle: "Villa Cleaning Abu Dhabi | Deep Cleaning Services",
+    metaDescription: "Villa, apartment and office deep cleaning in Abu Dhabi, Khalifa City, Al Reem and Saadiyat. Free quote on WhatsApp: +971 56 312 9254.",
     intro: "As the UAE capital, Abu Dhabi is home to some of the country's most prestigious addresses — from the island communities of Al Reem and Saadiyat to the family villas of Khalifa City and the cultural landmarks along the Corniche. Al Haya's Abu Dhabi teams are trained to match that standard on every visit.",
     sections: [
       {
@@ -425,8 +425,8 @@ export const emirates: Emirate[] = [
     description: "Al Haya's cleaning services in Sharjah combine affordability with quality. We serve the cultural capital's diverse neighborhoods, from modern apartments to traditional villas, with the same high standards we bring everywhere.",
     image: "/images/locations/sharjah.webp",
     heroImage: "/images/locations/sharjah.webp",
-    metaTitle: "Cleaning Services in Sharjah",
-    metaDescription: "Affordable professional cleaning in Sharjah. Apartments, villas, and offices cleaned to the highest standards.",
+    metaTitle: "Villa Cleaning Sharjah | Deep Cleaning Services",
+    metaDescription: "Villa, apartment and move-out deep cleaning in Sharjah: Al Nahda, Al Majaz, Muwaileh and more. Free quote on WhatsApp: +971 56 312 9254.",
     intro: "Sharjah, the UAE's cultural capital, mixes established residential districts like Al Nahda and Al Majaz with fast-growing communities like Muwaileh. Al Haya serves families and businesses across the emirate, keeping the same eco-friendly products and trained staff we use everywhere else in the UAE.",
     sections: [
       {
@@ -578,8 +578,8 @@ export const emirates: Emirate[] = [
     description: "Al Haya brings its professional cleaning expertise to Ajman, offering affordable services for homes and offices throughout this compact emirate. Quality cleaning does not have to break the bank.",
     image: "/images/locations/ajman.webp",
     heroImage: "/images/heroes/ajman-hero.webp",
-    metaTitle: "Cleaning Services in Ajman",
-    metaDescription: "Affordable professional cleaning in Ajman. Home and office cleaning across the emirate.",
+    metaTitle: "Villa Cleaning Ajman | Deep Cleaning Services",
+    metaDescription: "Villa, apartment and office deep cleaning in Ajman: Al Rashidiya, Al Nuaimia, Emirates City. Free quote on WhatsApp: +971 56 312 9254.",
     intro: "Ajman is the UAE's smallest emirate, but its residential communities — from Al Rashidiya to the high-density towers of Emirates City — are home to thousands of families who deserve the same professional cleaning standard as anywhere else in the country. Al Haya serves the whole emirate directly.",
     sections: [
       {
@@ -681,8 +681,8 @@ export const emirates: Emirate[] = [
     description: "Even in the UAE's quieter emirates, Al Haya delivers premium cleaning. Our services in Umm Al Quwain cater to villas, apartments, and commercial spaces across the emirate.",
     image: "/images/locations/umm-al-quwain.webp",
     heroImage: "/images/heroes/umm-al-quwain-hero.webp",
-    metaTitle: "Cleaning Services in Umm Al Quwain",
-    metaDescription: "Professional cleaning in Umm Al Quwain. Villa, apartment, and commercial cleaning services.",
+    metaTitle: "Cleaning Services Umm Al Quwain | Villa & Home",
+    metaDescription: "Villa, home and office cleaning in Umm Al Quwain: UAQ Marina, Old Town, Al Salamah. Free quote on WhatsApp: +971 56 312 9254.",
     intro: "Umm Al Quwain is one of the UAE's quieter emirates, with a mix of waterfront communities like UAQ Marina and long-established residential areas around the Old Town and Al Salamah. Al Haya makes the trip regularly, so residents here get the same professional standard as bigger, busier emirates.",
     sections: [
       {
@@ -784,8 +784,8 @@ export const emirates: Emirate[] = [
     description: "From beachfront resorts to mountain-view villas, Ras Al Khaimah offers diverse properties — and Al Haya cleans them all. Our teams bring professional quality to this beautiful northern emirate.",
     image: "/images/locations/ras-al-khaimah2.webp",
     heroImage: "/images/heroes/ras-al-khaimah-hero.webp",
-    metaTitle: "Cleaning Services in Ras Al Khaimah",
-    metaDescription: "Professional cleaning in Ras Al Khaimah. Villas, apartments, and offices across the emirate.",
+    metaTitle: "Villa Cleaning Ras Al Khaimah | Deep Cleaning RAK",
+    metaDescription: "Villa, apartment and office deep cleaning in Ras Al Khaimah: Al Hamra, Al Marjan, RAK City. Free quote on WhatsApp: +971 56 312 9254.",
     intro: "Ras Al Khaimah's property mix is one of the most varied in the UAE — beachfront resorts and apartments on Al Marjan Island, family villas in RAK City, and quieter homes around Khuzam. Al Haya's teams are equipped to handle all of it, from sea-facing glass to mountain-view terraces.",
     sections: [
       {
@@ -912,8 +912,8 @@ export const emirates: Emirate[] = [
     description: "Al Haya's presence in Fujairah ensures that the UAE's east coast has access to the same professional cleaning standards as the rest of the country. We serve homes and businesses throughout this scenic emirate.",
     image: "/images/locations/fujairah.webp",
     heroImage: "/images/heroes/fujairah-hero.webp",
-    metaTitle: "Cleaning Services in Fujairah",
-    metaDescription: "Professional cleaning services in Fujairah. Homes and offices on the UAE's east coast.",
+    metaTitle: "Villa Cleaning Fujairah | Deep Cleaning Services",
+    metaDescription: "Villa, home and office deep cleaning in Fujairah City, Dibba and Kalba. Free quote on WhatsApp: +971 56 312 9254.",
     intro: "Fujairah is the only UAE emirate on the Gulf of Oman coast, and its communities — Fujairah City, Dibba Al Fujairah, and Kalba — span mountain-backed residential streets and coastal properties. Al Haya extends its standard UAE-wide service to the east coast, so residents don't have to settle for a smaller local provider.",
     sections: [
       {

@@ -18,7 +18,7 @@ export const services: Service[] = [
     icon: "home",
     keywords: ["villa cleaning Dubai", "villa cleaning services Dubai", "villa deep cleaning Dubai", "house cleaning Dubai", "villa cleaning UAE", "luxury villa cleaning Dubai"],
     metaTitle: "Villa Cleaning Dubai | Villa Deep Cleaning Services UAE",
-    metaDescription: "Top-rated villa cleaning in Dubai & all UAE Emirates. Eco-friendly products, trained & vetted staff. Free quote: +971 56 312 9254.",
+    metaDescription: "Villa cleaning in Dubai, Sharjah, Ajman and all UAE emirates: full villa deep cleans, move-in and move-out. Free WhatsApp quote: +971 56 312 9254.",
     relatedServices: ["deep-cleaning", "sofa-carpet-cleaning", "window-cleaning"],
     faqs: [
       { question: "How much does villa cleaning cost in Dubai?", answer: "Villa cleaning prices depend on the size of your villa, the number of bedrooms and bathrooms, and whether it's a one-time or recurring service. Call or WhatsApp +971 56 312 9254 for a free, no-obligation quote tailored to your home." },
@@ -95,8 +95,8 @@ export const services: Service[] = [
     image: "/images/services/move-in-move-out-cleaning.webp",
     icon: "truck",
     keywords: ["move out cleaning Dubai", "move in cleaning Dubai", "end of tenancy cleaning Dubai", "move out cleaning UAE", "handover cleaning Dubai", "deposit refund cleaning Dubai"],
-    metaTitle: "Move In Move Out Cleaning Dubai | End of Tenancy UAE",
-    metaDescription: "Professional move-in & move-out cleaning in Dubai to landlord standards. Helps secure your full deposit refund. Free quote: +971 56 312 9254.",
+    metaTitle: "Move Out Cleaning Dubai | Move In & End of Tenancy",
+    metaDescription: "Move-out and move-in house cleaning in Dubai and the UAE: empty villas and apartments cleaned before handover. Free WhatsApp quote: +971 56 312 9254.",
     relatedServices: ["deep-cleaning", "window-cleaning", "post-construction-cleaning"],
     faqs: [
       { question: "Will move-out cleaning help me get my deposit back?", answer: "Yes. We clean to landlord-inspection standards — including wardrobes, cabinets, window tracks, and fixtures — which helps secure your full deposit refund." },
