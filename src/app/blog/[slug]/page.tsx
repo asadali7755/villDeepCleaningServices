@@ -4,7 +4,7 @@ import { blogPosts, getBlogPostBySlug } from "@/data/blog";
 import { BlogArticle } from "@/components/blog/BlogArticle";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { generateArticleSchema, generateBreadcrumbSchema, generateFAQSchemaFromList } from "@/lib/schema";
-import { QuoteCard } from "@/components/ui/QuoteCard";
+import { BlogBookingBox } from "@/components/blog/BlogBookingBox";
 import { RequestCallButton } from "@/components/ui/RequestCallButton";
 
 interface PageProps {
@@ -59,10 +59,11 @@ export default async function BlogPostPage({ params }: PageProps) {
         <div className="flex justify-center mb-8">
           <RequestCallButton source={`Blog post — ${post.title}`} size="lg" />
         </div>
-        <QuoteCard
-          source={`Blog post — ${post.title}`}
-          heading="Need this done properly? Get a free visit"
-          className="max-w-md mx-auto"
+        <BlogBookingBox
+          source={post.title}
+          defaultService={post.relatedServices?.[0] ?? ""}
+          heading="Need this done properly? Book now"
+          className="max-w-xl mx-auto"
         />
       </section>
     </>

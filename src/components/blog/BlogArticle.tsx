@@ -1,8 +1,10 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import type { BlogPost } from "@/types";
 import { Button } from "@/components/ui/Button";
 import { services } from "@/data/services";
+import { BlogBookingBox } from "@/components/blog/BlogBookingBox";
 import { ChevronRight, Calendar, Clock, Tag, Check, Sparkles, ArrowRight, ArrowUpRight, HelpCircle } from "lucide-react";
 
 interface BlogArticleProps {
@@ -96,7 +98,8 @@ export function BlogArticle({ post }: BlogArticleProps) {
 
           {/* Sections */}
           {post.sections.map((section, idx) => (
-            <div key={section.heading} id={slugify(section.heading)} className="mb-12 scroll-mt-28">
+            <Fragment key={section.heading}>
+            <div id={slugify(section.heading)} className="mb-12 scroll-mt-28">
               <div className="flex items-center gap-4 mb-5">
                 <span className="flex-shrink-0 w-11 h-11 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center font-display font-bold text-gold">
                   {String(idx + 1).padStart(2, "0")}
@@ -129,6 +132,15 @@ export function BlogArticle({ post }: BlogArticleProps) {
                 )}
               </div>
             </div>
+            {idx === Math.min(1, post.sections.length - 1) && (
+              <BlogBookingBox
+                source={post.title}
+                defaultService={post.relatedServices?.[0] ?? ""}
+                heading="Want this done for you? Book now"
+                className="mb-12 md:ml-[3.75rem]"
+              />
+            )}
+            </Fragment>
           ))}
 
           {/* Inline CTA banner */}
